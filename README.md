@@ -19,16 +19,16 @@ This is what a charity looks like when the person running it is a developer with
 Three short deck videos with original NoBanks music.
 
 **The Musella mission, why this exists:**
-
-<!-- DROP-VIDEO-1 -->
+  
+https://github.com/user-attachments/assets/a07062e7-fbb4-43e1-820f-a8d6c825cb6f
 
 **Roasting cancer, the comedy fundraising model:**
 
-<!-- DROP-VIDEO-2 -->
+https://github.com/user-attachments/assets/da33c418-59ea-408d-b7c4-c36af1268898
 
 **On stage, the brand:**
 
-<!-- DROP-VIDEO-3 -->
+https://github.com/user-attachments/assets/90b393ad-af0a-483a-80fc-597d58562537
 
 ---
 
